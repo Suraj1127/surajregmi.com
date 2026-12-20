@@ -1,0 +1,47 @@
+---
+title: "Suraj Regmi"
+subtitle: "Data scientist · math explainer · lifelong learner"
+image: images/profile.svg
+about:
+  template: trestles
+  image-shape: round
+  image-width: 14em
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/Suraj1127
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/suraj-regmi-8006b9a8/
+    - icon: envelope
+      text: Email
+      href: mailto:regmi125@gmail.com
+listing:
+  id: recent-posts
+  contents: posts
+  sort: "date desc"
+  type: table
+  max-items: 5
+  fields: [date, title, categories]
+---
+
+<!-- DRAFT: rewrite this in your own voice. -->
+
+Hi, I'm Suraj. I'm a senior data scientist in Chicago, originally from Nepal. I love understanding things deeply, especially math, statistics and machine learning, and then explaining them as clearly as I can.
+
+This site is where I write about what I'm learning: math intuitions, code, data science, and the occasional life lesson.
+
+## Education
+
+**University of Alabama in Huntsville** · MS in Computer Science · 2021 to 2023
+
+**MIT (MITx)** · MicroMasters in Statistics and Data Science · 2024 to 2026
+
+**Visvesvaraya Technological University** · BE in Mechanical Engineering · 2013 to 2017
+
+## Recent posts
+
+::: {#recent-posts}
+:::
+
+[All posts →](blog.qmd)

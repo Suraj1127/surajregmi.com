@@ -1,0 +1,20 @@
+---
+title: "My journey"
+toc: false
+---
+
+<!-- DRAFT: a starting outline from facts you've shared. Rewrite freely in your own words. -->
+
+**Nepal.** I grew up in a family that put education first. My father had a knack for math and showed it to me early, so I never feared it.
+
+**India, 2013 to 2017.** I studied mechanical engineering on a scholarship. On the side, I taught myself programming and math through online courses, and that is where data science found me.
+
+**Kathmandu, 2018 to 2021.** I worked on data science and AI projects, and ran AI workshops and mentored students with AI for Development and Girls in Tech Nepal. Sharing knowledge with a community was one of the best parts.
+
+**Writing, 2020 onward.** I started explaining math and ML intuitions in writing for Towards Data Science and Hacker Noon, and was named Hacker Noon's Contributor of the Year (Algorithms) in 2020.
+
+**Huntsville, 2021 to 2023.** MS in Computer Science at UAH, where I worked with NASA IMPACT and wrote a thesis on unsupervised image segmentation with deep learning.
+
+**Chicago, 2023 onward.** Data scientist, then senior data scientist, in healthcare. Along the way I completed the MIT MicroMasters in Statistics and Data Science.
+
+**Next.** Learning deeply, writing clearly, and figuring out the rest in public, here.

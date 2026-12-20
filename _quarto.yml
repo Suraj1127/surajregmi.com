@@ -1,0 +1,49 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - CNAME
+    - files/
+
+website:
+  title: "Suraj Regmi"
+  site-url: https://surajregmi.com
+  description: "Learnings, math, code, data science and life lessons."
+  favicon: images/favicon.svg
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: blog.qmd
+        text: Blog
+      - href: journey.qmd
+        text: My journey
+      - href: cv.qmd
+        text: CV
+    right:
+      - icon: github
+        href: https://github.com/Suraj1127
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/suraj-regmi-8006b9a8/
+        aria-label: LinkedIn
+      - icon: rss
+        href: blog.xml
+        aria-label: RSS feed
+  page-footer:
+    left: "© 2026 Suraj Regmi"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+    css: styles.css
+    toc: true
+    code-copy: true
+    code-overflow: wrap
+    html-math-method: katex
+
+execute:
+  freeze: auto

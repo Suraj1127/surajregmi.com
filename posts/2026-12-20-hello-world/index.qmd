@@ -1,0 +1,12 @@
+---
+title: "Hello, world"
+date: "2026-12-20"
+categories: [life]
+description: "Why I'm starting this site."
+---
+
+<!-- DRAFT: replace with your own first post. -->
+
+This is my new home on the web. I'll write about the things I'm learning: math, code, data science, and lessons from life.
+
+Writing has always been how I understand things best. If I can explain it clearly, I know it.
