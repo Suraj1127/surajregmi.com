@@ -18,6 +18,8 @@ website:
         text: Blog
       - href: journey.qmd
         text: My journey
+      - href: publications.qmd
+        text: Publications
       - href: cv.qmd
         text: CV
     right:
@@ -27,6 +29,9 @@ website:
       - icon: linkedin
         href: https://www.linkedin.com/in/suraj-regmi-8006b9a8/
         aria-label: LinkedIn
+      - icon: mortarboard
+        href: https://scholar.google.com/citations?user=bPjiCBMAAAAJ&hl=en
+        aria-label: Google Scholar
       - icon: rss
         href: blog.xml
         aria-label: RSS feed
