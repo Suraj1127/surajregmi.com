@@ -1,6 +1,8 @@
 ---
 title: "How Many Samples Are Needed to Detect System Improvement?"
 date: "2025-10-05"
+description: "How many samples do you need to audit to show a new system has better precision? A power analysis."
+image: thumbnail.png
 categories: ["Mathematics", "Statistics", "Data Science"]
 aliases:
   - /posts/2025/10/num-samples-for-improvement/

@@ -1,6 +1,8 @@
 ---
 title: "A Baseline for Detecting Misclassified and Out-of-Distribution Examples in Neural Networks: An Explainer"
 date: "2023-12-11"
+description: "An explainer of the classic baseline paper: why softmax confidence helps detect misclassified and out-of-distribution inputs."
+image: thumbnail.png
 categories: ["OOD Detection", "Machine Learning", "Deep Learning"]
 aliases:
   - /posts/2023/12/ood-baseline-explainer/

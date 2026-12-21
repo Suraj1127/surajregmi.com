@@ -1,6 +1,8 @@
 ---
 title: "Towards Data Science Articles"
 date: "2024-09-30"
+description: "My Towards Data Science articles on math, statistics, machine learning and algorithms."
+image: thumbnail.png
 categories: ["Blogging", "Towards Data Science"]
 aliases:
   - /posts/2024/09/tds-articles/

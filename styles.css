@@ -1,3 +1,17 @@
 /* Small tweaks only. Leave empty if you like the defaults. */
 body { font-size: 1.05rem; }
 .quarto-title-banner { margin-bottom: 1rem; }
+
+/* About page: left-align content, justify paragraphs only */
+div.quarto-about-jolla main { text-align: left; }
+div.quarto-about-jolla main p { text-align: justify; hyphens: auto; }
+
+/* CV: role on the left, dates on the right */
+.cv-role p { display: flex; justify-content: space-between; align-items: baseline; gap: 0 1.5rem; margin: 1.1rem 0 0.35rem; }
+.cv-role .cv-date { color: var(--bs-secondary-color, #6c757d); white-space: nowrap; font-size: 0.95em; }
+@media (max-width: 576px) { .cv-role p { flex-direction: column; } }
+
+/* Blog grid: show whole 16:9 images without cropping */
+.quarto-grid-item .card-img-top img, .quarto-grid-item img.thumbnail-image {
+  width: 100%; height: auto !important; aspect-ratio: 16 / 9; object-fit: contain; background: #fff;
+}

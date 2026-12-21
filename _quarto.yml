@@ -10,14 +10,15 @@ website:
   site-url: https://surajregmi.com
   description: "Learnings, math, code, data science and life lessons."
   favicon: images/favicon.svg
+  image: images/profile.jpg
+  open-graph: true
+  twitter-card: true
   navbar:
     left:
       - href: index.qmd
         text: Home
       - href: blog.qmd
         text: Blog
-      - href: journey.qmd
-        text: My journey
       - href: publications.qmd
         text: Publications
       - href: cv.qmd

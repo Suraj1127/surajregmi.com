@@ -1,6 +1,8 @@
 ---
 title: "HackerNoon Articles"
 date: "2024-09-30"
+description: "My HackerNoon articles on algorithms, from the Viterbi algorithm to the secretary problem."
+image: thumbnail.png
 categories: ["Blogging", "HackerNoon"]
 aliases:
   - /posts/2024/09/hackernoon-articles/
