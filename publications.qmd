@@ -3,39 +3,23 @@ title: "Publications"
 toc: false
 ---
 
-You can also find my articles on [my Google Scholar profile](https://scholar.google.com/citations?user=bPjiCBMAAAAJ&hl=en).
+Also on [Google Scholar](https://scholar.google.com/citations?user=bPjiCBMAAAAJ&hl=en).
 
-* **Regmi, S.** (2023). Unsupervised Image Segmentation in Satellite Imagery Using Deep Learning. The University of
-Alabama in Huntsville.
-* Bearss, M., Hemming, N., **Regmi, S.**, Alonso, J., Roark, N., Di, V. Petty, M. (2022). Learning to Win Strike Force
-One with Autonomy.
-* Banick, R., **Regmi, S.**, Sarma, N. (2022). Exploring smartphone data to estimate mobility in India.
-* World Bank, 2019. Nepal Development Update, December 2019: Envisioning a Future Data Ecosystem in Federal Nepal.
-* Heyns, A., Banick, R., **Regmi, S.** (2021). Roads Development Optimization for All-Season Service Accessibility
-Improvement in Rural Nepal Using a Novel Cost-Time Model and Evolutionary Algorithm. World Bank PRWP.
-* Banick, R., Heyns, A., **Regmi, S.** (2021). Evaluation of rural roads construction alternatives according to seasonal
-service accessibility using a novel multi-modal cost-time model . Journal of Transport Geography, 93, [103057].
-* Dixit, A. **Regmi, S.** (2021). Use of alternative data: High frequency readout of the situation–COVID policies,
-mobility, and R-Number. arXiv preprint arXiv:2109.00050, 2021 - arxiv.org.
+### 2023
 
-## Selected papers
+- **Regmi, S.** (2023). *Unsupervised Image Segmentation in Satellite Imagery Using Deep Learning.* MS thesis, The University of Alabama in Huntsville.
 
-### Roads development optimization for all-season service accessibility improvement in rural Nepal using a novel cost-time model and evolutionary algorithm
+### 2022
 
-*World Bank Policy Research Working Papers*, 2021 · [Read the paper](https://elibrary.worldbank.org/doi/epdf/10.1596/1813-9450-9526)
+- Bearss, M., Hemming, N., **Regmi, S.**, Alonso, J., Roark, N., Di, V., Petty, M. (2022). *Learning to Win Strike Force One with Autonomy.*
+- Banick, R., **Regmi, S.**, Sarma, N. (2022). *Exploring Smartphone Data to Estimate Mobility in India.*
 
-::: {.callout-note collapse="true" appearance="minimal"}
-## Abstract
+### 2021
 
-Existing methods of prioritizing rural roads for construction in hilly and mountainous settings require expensive data collection or major simplifications of ground conditions. Traditional social surplus based-methods favor economic and political decision criteria over social criteria, despite evidence of the latter's importance, and struggle to scale beyond major roads to feeder roads, forcing local governments with limited capacity to adopt ad-hoc alternative criteria. Using roads proposed for construction in Nepal's remote Karnali province, this paper develops a scalable method to prioritize these roads for inclusion in construction plans with the aim of optimizing potential accessibility improvements to specified services in dry and monsoon seasons'within Karnali's infrastructure budget constraints. Road-specific improvements in accessibility to services are measured by estimating accessibility changes resulting from each proposed road within a multimodal accessibility model. In this paper, walking across Karnali's mountainous, high-elevation terrain is incorporated as a primary modality'a rarity in related accessibility literature. These improvements are implemented within heuristic and integer-linear programming optimization models. Optimization-determined solutions were calculated within a day, and substantially outperformed the actual roads selected by Karnali's provincial government in terms of accessibility, efficiency, and political economy.
-:::
+- Banick, R., Heyns, A., **Regmi, S.** (2021). Evaluation of rural roads construction alternatives according to seasonal service accessibility improvement using a novel multi-modal cost-time model: A study in Nepal's remote and mountainous Karnali province. *Journal of Transport Geography*, 93, 103057. [[Paper]](https://www.sciencedirect.com/science/article/abs/pii/S0966692321001101)
+- Heyns, A., Banick, R., **Regmi, S.** (2021). Roads development optimization for all-season service accessibility improvement in rural Nepal using a novel cost-time model and evolutionary algorithm. *World Bank Policy Research Working Paper* 9526. [[Paper]](https://elibrary.worldbank.org/doi/epdf/10.1596/1813-9450-9526)
+- Dixit, A., **Regmi, S.** (2021). Use of alternative data: High frequency readout of the situation: COVID policies, mobility, and R-number. *arXiv:2109.00050.* [[Paper]](https://arxiv.org/abs/2109.00050)
 
-### Evaluation of rural roads construction alternatives according to seasonal service accessibility improvement using a novel multi-modal cost-time model: A study in Nepal's remote and mountainous Karnali province
+### 2019
 
-*Journal of Transport Geography*, 2021 · [Read the paper](https://www.sciencedirect.com/science/article/abs/pii/S0966692321001101)
-
-::: {.callout-note collapse="true" appearance="minimal"}
-## Abstract
-
-Transport and economic geographers' accessibility models provide nuanced descriptions of accessibility gains to investments in structured environments but struggle to accurately reflect the complex mobility constraints in rural, mountainous areas of the developing world. This forces planners in such contexts to employ cruder measures of accessibility gains to each road, particularly where large collections of feeder roads inflate data collection expenses. To address this disconnect we develop a scalable method for evaluating the cost-efficiency of rural roads investments based on seasonal accessibility improvements to specified services. Accessibility improvements are measured using road-specific multi-modal cost-distance models, incorporating terrain, seasonal effects, and extensive off-network walking travel. Using our models, we estimate and compare accessibility improvements for a large collection of proposed rural feeder roads in a case study of Nepal's remote, mountainous Karnali province. The developed model and workflow can be adapted to compare accessibility gains from roads or other investments in equivalently rugged, remote, and data-poor environments, opening the door to more rigorous accounting of accessibility in a traditionally neglected context.
-:::
+- World Bank (2019). *Nepal Development Update, December 2019: Envisioning a Future Data Ecosystem in Federal Nepal.*

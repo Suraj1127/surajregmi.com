@@ -1,6 +1,8 @@
 ---
 title: "Interpretation of Area Under the ROC Curve"
 date: "2024-05-23"
+description: "A proof that AUROC is the probability a random positive scores higher than a random negative."
+image: roc_curve.png
 categories: ["Mathematics", "Data Science", "Probability"]
 aliases:
   - /posts/2024/05/auc-roc-interpretation/

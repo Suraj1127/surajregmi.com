@@ -1,6 +1,8 @@
 ---
 title: "How Did Feynman Calculate Cube Root So Faster?"
 date: "2026-01-10"
+description: "The calculus behind Feynman's famous cube-root duel with an abacus."
+image: thumbnail.png
 categories: ["Mathematics", "Richard Feynman", "Calculus"]
 aliases:
   - /posts/2026/01/feynman-cube-root-calculation/

@@ -1,11 +1,11 @@
 ---
 title: "Suraj Regmi"
-subtitle: "Senior Data Scientist, Health Care Service Corporation · Chicago, IL"
+subtitle: "Senior Data Scientist · Chicago, IL"
 image: images/profile.jpg
 about:
-  template: trestles
+  template: jolla
   image-shape: round
-  image-width: 14em
+  image-width: 12em
   links:
     - icon: github
       text: GitHub
@@ -14,7 +14,7 @@ about:
       text: LinkedIn
       href: https://www.linkedin.com/in/suraj-regmi-8006b9a8/
     - icon: mortarboard
-      text: Google Scholar
+      text: Scholar
       href: https://scholar.google.com/citations?user=bPjiCBMAAAAJ&hl=en
     - icon: twitter-x
       text: X
@@ -28,18 +28,21 @@ listing:
   sort: "date desc"
   type: table
   max-items: 5
-  fields: [date, title, categories]
+  fields: [date, title]
+  sort-ui: false
+  filter-ui: false
+  date-format: "MMM D, YYYY"
 ---
 
-I am a data scientist at Health Care Service Corporation (Blue Cross and Blue Shield of Illinois, Montana, New Mexico, Oklahoma, and Texas). I earned my MS in Computer Science from the University of Alabama in Huntsville (UAH), where my coursework and research was focused on data science/machine learning. Advised by Dr. Huaming Zhang, my thesis research was on the application of unsupervised image segmentation methods in satellite imaging.
+I am a senior data scientist at Health Care Service Corporation (Blue Cross and Blue Shield of Illinois, Montana, New Mexico, Oklahoma, and Texas), where I build machine learning and agentic AI systems for payment integrity. I earned my MS in Computer Science from the University of Alabama in Huntsville (UAH), where my coursework and research focused on data science and machine learning. Advised by Dr. Huaming Zhang, I wrote my thesis on unsupervised image segmentation in satellite imagery. I also completed the MITx MicroMasters in Statistics and Data Science.
 
-Prior to my MS at UAH, I worked with World Bank as a data science consultant on social science domain. I also had a little stinct with InfoDevelopers Pvt. Ltd. as an AI Developer before joining World Bank. I obtained my bachelor's degree on mechanical engineering from Visvesvaraya Technological University.
+Before my MS, I worked with the World Bank as a data science consultant in the social science domain, and before that I had a short stint as an AI developer at InfoDevelopers Pvt. Ltd. I earned my bachelor's degree in mechanical engineering from Visvesvaraya Technological University.
 
-**Knowledge** is my passion. I find joy in understanding something and expanding my horizon. The use of knowledge to do good deeds or bring positive change is my calling (or purpose). Dissemination of knowledge is my hobby. I love sharing my knowledge in the form of blogs, papers, articles, presentations, and so on.
+**Knowledge** is my passion. I find joy in understanding something and expanding my horizons. Using knowledge to do good and bring positive change is my calling. Sharing knowledge is my hobby: I love sharing what I learn through blogs, papers, articles, and presentations.
 
-As a **epistemophile**, I love reading books, perusing research papers, taking courses, and engaging in knowledge related activities. I also love expressing my creativity in the form of writing, coding, problem solving, poetry, and design. I also appreciate creativity and art of any form and enjoy them. 
+As an **epistemophile**, I love reading books, perusing research papers, taking courses, and engaging in anything that grows my knowledge. I also love expressing my creativity through writing, coding, problem solving, poetry, and design, and I appreciate creativity and art of every form.
 
-I love both indoor and outdoor sports (the less contact, the better). I love following, watching, and playing cricket. Test cricket is my favorite form of sports both to watch and play. I have played a lot of informal test cricket all over my childhood (😉 you know what I mean here). Recently, I have started to play tennis. I also love playing table tennis (ping pong). I find board games stimulating and fun. I love chess, sequence, word games, sudoku, and crossword puzzles.
+I love both indoor and outdoor sports (the less contact, the better). I love following, watching, and playing cricket, and Test cricket is my favorite form both to watch and to play. I played a lot of informal Test cricket throughout my childhood (😉 you know what I mean here). Recently, I have started playing tennis, and I also love table tennis. I find board games stimulating and fun: chess, Sequence, word games, sudoku, and crossword puzzles.
 
 ## Recent posts
 

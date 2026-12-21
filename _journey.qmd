@@ -1,4 +1,5 @@
 ---
+# Draft: files starting with "_" are not published. Rename to journey.qmd and add it to the navbar in _quarto.yml when ready.
 title: "My journey"
 toc: false
 ---
