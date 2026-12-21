@@ -11,9 +11,11 @@ My personal site, built with [Quarto](https://quarto.org) and published to GitHu
 3. Preview locally: `quarto preview` (opens in your browser, reloads as you save).
 4. Publish: `git add . && git commit -m "New post" && git push`. The site updates in about 2 minutes.
 
-Categories in use: `life`, `learnings`, `math`, `code`, `data science`. Add new ones freely; the Blog page picks them up.
+Categories are free text, for example `Mathematics`, `Statistics`, `Data Science`. Add new ones freely; the Blog page picks them up.
 
-**Update the CV**: replace `files/cv.pdf` with the new PDF (same name), then push.
+**Update the CV**: edit `cv.qmd`. To also offer a PDF, put it at `files/cv.pdf` and uncomment the download line at the top of `cv.qmd`.
+
+**Add a publication**: edit `publications.qmd`.
 
 **Posts with heavy code**: run `quarto render` locally first and commit the `_freeze/` folder, so the build reuses your results instead of re-running the code. If a post needs a new Python package, add it to `requirements.txt`.
 
@@ -25,7 +27,8 @@ Categories in use: `life`, `learnings`, `math`, `code`, `data science`. Add new 
 | `index.qmd` | Home / About page |
 | `blog.qmd` | Blog listing with categories and search |
 | `journey.qmd` | My journey |
-| `cv.qmd`, `files/cv.pdf` | CV page and PDF |
+| `cv.qmd` | CV page |
+| `publications.qmd` | Publications |
 | `posts/` | One folder per post |
 | `styles.css` | Small style tweaks (optional) |
 | `CNAME` | Custom domain |
