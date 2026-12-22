@@ -1,104 +1,16 @@
 ---
 title: "Curriculum Vitae"
-toc: true
-toc-title: "On this page"
+toc: false
+page-layout: full
 aliases:
   - /resume
 ---
 
-<!-- To add a PDF version: put it at files/cv.pdf and uncomment the next line. -->
-<!-- [Download as PDF](files/cv.pdf){.btn .btn-outline-primary .btn-sm} -->
+<!-- The CV itself is cv/cv.typ. See the README for how to rebuild files/cv.pdf. -->
 
-## Education
-
-::: {.cv-role}
-[**MITx MicroMasters in Statistics and Data Science** (General Track), Massachusetts Institute of Technology]{.cv-what} [Jan 2024 – Dec 2026]{.cv-date}
-:::
-
-GPA 4.0. Courses: Probability (6.041x), Statistics (18.6501x), Machine Learning (6.86x), Statistical Modeling and Computation in Applications (6.419x).
-
-::: {.cv-role}
-[**M.S. in Computer Science**, University of Alabama in Huntsville]{.cv-what} [Aug 2021 – Apr 2023]{.cv-date}
-:::
-
-GPA 4.0. Thesis: *Unsupervised Image Segmentation Using Deep Learning*, advised by Dr. Huaming Zhang.\
-Relevant courses: Machine Learning, Deep Learning, Reinforcement Learning, Big Data, Data Mining, Algorithms.
-
-::: {.cv-role}
-[**B.E. in Mechanical Engineering**, Visvesvaraya Technological University]{.cv-what} [Aug 2013 – Jun 2017]{.cv-date}
-:::
-
-First Class with Distinction. Best Outgoing Student of the Year, 2017.
-
-## Experience
-
-::: {.cv-role}
-[**Senior Data Scientist**, Health Care Service Corporation (Blue Cross and Blue Shield of IL, MT, NM, OK, TX) · Chicago, IL]{.cv-what} [Jun 2023 – Present]{.cv-date}
-:::
-
-- Architected, designed, and developed an **agentic AI solution** that identifies overpayments across payment-integrity concepts such as duplicate claims, delivering **over \$3M in incremental ROI per year**.
-- Developed an **end-to-end Coordination of Benefits (COB) solution** implementing multiple NAIC COB rules.
-- Built and productionized ML and rule-based pipelines that score hundreds of millions of claims per year, preventing **\$55M** in duplicate and mis-coordinated payments.
-- Delivered an executive-level precision KPI dashboard, and partnered with Business Operations and Claims Recovery teams to accelerate the rollout of new payment-integrity solutions.
-
-::: {.cv-role}
-[**Graduate Research Assistant**, NASA IMPACT, University of Alabama in Huntsville · Huntsville, AL]{.cv-what} [Aug 2021 – Apr 2023]{.cv-date}
-:::
-
-- Developed transformer-based weather forecasting models in PyTorch using Swin Transformers.
-- Raised aviation contrail detection recall by **30%** using U-Net image segmentation models.
-- Automated image ingestion and labeling services for Mars HiRISE imagery.
-
-::: {.cv-role}
-[**Data Science Intern**, Blue Cross and Blue Shield of IL, MT, NM, OK, TX · Chicago, IL]{.cv-what} [Jun 2022 – Aug 2022]{.cv-date}
-:::
-
-- Built a gradient-boosted model to flag overpaid claims (about **\$2.1M** per year), lifting F1 score by **17%**.
-
-::: {.cv-role}
-[**Data Scientist**, The World Bank · Kathmandu, Nepal]{.cv-what} [Jul 2018 – Aug 2021]{.cv-date}
-:::
-
-- Built a household-level poverty propensity model using deep factorization machines (F1 score of 0.81).
-- Co-authored a genetic algorithm-based road network optimization paper that cut road construction cost by 60%.
-- Developed the Python libraries `nepali-roman` and `pymobility` (40K+ downloads) and a real-time COVID-19 R-number dashboard for Nepal.
-- Drove data storytelling with interactive maps and KPI dashboards that guided humanitarian response and policy papers.
-
-::: {.cv-role}
-[**AI Developer**, InfoDevelopers Pvt. Ltd. · Kathmandu, Nepal]{.cv-what} [Feb 2018 – Aug 2018]{.cv-date}
-:::
-
-- Led full-stack delivery of a Django Oscar e-commerce platform with ML-based recommendations.
-
-## Publications
-
-See [Publications](publications.qmd).
-
-## Skills
-
-**Machine learning and data science:** Python, PyTorch, TensorFlow, PySpark, scikit-learn, pandas, Matplotlib, SQL, Databricks, Git\
-**Software:** Django, JavaScript, HTML/CSS, MongoDB
-
-## Honors and awards
-
-- Special Achievement Award, Data and Analytics Division, Health Care Service Corporation, 2024
-- Graduate Assistantship, NASA IMPACT, University of Alabama in Huntsville, 2021
-- Hacker Noon Contributor of the Year, Algorithms, 2020 (57% of the votes)
-- Best Outgoing Student of the Year, Brindavan College of Engineering, 2017
-- Indian Embassy Scholarship, EdCIL (India) Limited, 2013
-
-## Teaching and mentoring
-
-::: {.cv-role}
-[**Mentor**, Girls in Tech Nepal]{.cv-what} [Aug 2021 – Dec 2021]{.cv-date}
-:::
-
-- Guided mentees on career paths and technical skills through weekly assignments and feedback.
-
-::: {.cv-role}
-[**Mentor**, Artificial Intelligence for Development (AID)]{.cv-what} [Aug 2018 – Aug 2021]{.cv-date}
-:::
-
-- Facilitated AI workshops across the Kathmandu Valley to promote AI education in Nepal.
-- Mentored fuse.ai open sessions run jointly by Fusemachines Nepal and AID.
-- Mentored 20+ AI projects exhibited at AI Expo Nepal 2019.
+```{=html}
+<p><a class="btn btn-outline-primary btn-sm" href="files/cv.pdf" download="Suraj_Regmi_CV.pdf"><i class="bi bi-download"></i> Download PDF</a></p>
+<object class="cv-pdf" data="files/cv.pdf#view=FitH" type="application/pdf" aria-label="Suraj Regmi's CV (PDF)">
+  <p>Your browser can't show the PDF here. <a href="files/cv.pdf">Open the CV</a> instead.</p>
+</object>
+```
