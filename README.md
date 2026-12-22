@@ -13,7 +13,7 @@ My personal site, built with [Quarto](https://quarto.org) and published to GitHu
 
 Categories are free text, for example `Mathematics`, `Statistics`, `Data Science`. Add new ones freely; the Blog page picks them up.
 
-**Update the CV**: edit `cv.qmd`. To also offer a PDF, put it at `files/cv.pdf` and uncomment the download line at the top of `cv.qmd`.
+**Update the CV**: edit `cv/cv.typ`, then run `quarto typst compile cv/cv.typ files/cv.pdf` and commit both files. Typst comes with Quarto, so there is nothing extra to install.
 
 **Add a publication**: edit `publications.qmd`.
 
@@ -27,7 +27,9 @@ Categories are free text, for example `Mathematics`, `Statistics`, `Data Science
 | `index.qmd` | Home / About page |
 | `blog.qmd` | Blog listing with categories and search |
 | `_journey.qmd` | My journey draft (files starting with `_` aren't published) |
-| `cv.qmd` | CV page |
+| `cv.qmd` | CV page (shows the PDF) |
+| `cv/cv.typ` | CV source |
+| `files/cv.pdf` | CV as a PDF, built from `cv/cv.typ` |
 | `publications.qmd` | Publications |
 | `posts/` | One folder per post |
 | `styles.css` | Small style tweaks (optional) |

@@ -1,6 +1,6 @@
 ---
 title: "Suraj Regmi"
-subtitle: "Senior Data Scientist · Chicago, IL"
+subtitle: "Data Scientist · Chicago, IL"
 image: images/profile.jpg
 about:
   template: jolla
@@ -34,7 +34,7 @@ listing:
   date-format: "MMM D, YYYY"
 ---
 
-I am a senior data scientist at Health Care Service Corporation (Blue Cross and Blue Shield of Illinois, Montana, New Mexico, Oklahoma, and Texas), where I build machine learning and agentic AI systems for payment integrity. I earned my MS in Computer Science from the University of Alabama in Huntsville (UAH), where my coursework and research focused on data science and machine learning. Advised by Dr. Huaming Zhang, I wrote my thesis on unsupervised image segmentation in satellite imagery. I also completed the MITx MicroMasters in Statistics and Data Science.
+I am a data scientist at Health Care Service Corporation, where I build data science and AI solutions for health insurance operations. My work covers a range of data products, from business rules to traditional machine learning to LLM and agentic workflows. I earned my MS in Computer Science from the University of Alabama in Huntsville (UAH), where my coursework and research focused on data science and machine learning. Advised by Dr. Huaming Zhang, I wrote my thesis on unsupervised image segmentation in satellite imagery. I also completed the MITx MicroMasters in Statistics and Data Science.
 
 Before my MS, I worked with the World Bank as a data science consultant in the social science domain, and before that I had a short stint as an AI developer at InfoDevelopers Pvt. Ltd. I earned my bachelor's degree in mechanical engineering from Visvesvaraya Technological University.
 

@@ -38,7 +38,6 @@ website:
         aria-label: RSS feed
   page-footer:
     left: "© 2026 Suraj Regmi"
-    right: "Built with [Quarto](https://quarto.org)"
 
 format:
   html:
