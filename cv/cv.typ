@@ -44,7 +44,7 @@
 
 = Experience
 
-#entry("Senior Data Scientist", "Jun 2023 – Present", "HCSC", place: "Chicago, IL")
+#entry("Senior Data Scientist", "Jun 2023 – Present", "Health Care Service Corporation", place: "Chicago, IL")
 - Architected, designed, and developed an agentic AI solution that identifies overpayments across payment integrity concepts such as duplicate claims, delivering over \$3M in incremental ROI per year.
 - Developed an end-to-end Coordination of Benefits (COB) solution implementing multiple NAIC COB rules, identifying \~\$50M in overpayments per year.
 - Developed a postpay duplicate claims solution combining business rules and traditional machine learning, identifying \~\$35M in overpayments per year.
@@ -55,10 +55,10 @@
 - Raised aviation contrail detection recall by 30% using U-Net image segmentation models.
 - Automated image ingestion and labeling services for Mars HiRISE imagery.
 
-#entry("Data Science Intern", "Jun 2022 – Aug 2022", "HCSC", place: "Chicago, IL")
+#entry("Data Science Intern", "Jun 2022 – Aug 2022", "Health Care Service Corporation", place: "Chicago, IL")
 - Built a gradient-boosted model to flag overpaid claims (about \$2.1M per year), lifting F1 score by 17%.
 
-#entry("Data Scientist", "Jul 2018 – Aug 2021", "The World Bank", place: "Kathmandu, Nepal")
+#entry("Associate Data Scientist (Consultant)", "Jul 2018 – Aug 2021", "The World Bank", place: "Kathmandu, Nepal")
 - Built a household-level poverty propensity model using deep factorization machines (F1 score of 0.81).
 - Co-authored a genetic algorithm-based road network optimization paper that cut road construction cost by 60%.
 - Developed the Python libraries `nepali-roman` and `pymobility` (40K+ downloads) and a real-time COVID-19 R-number dashboard for Nepal.
@@ -83,7 +83,7 @@
 
 = Skills
 
-*Machine learning and data science:* Python, PyTorch, TensorFlow, PySpark, scikit-learn, pandas, Matplotlib, SQL, Databricks, Git, LLM and agentic workflows
+*Machine Learning and Data Science:* Python, PyTorch, TensorFlow, PySpark, scikit-learn, pandas, Matplotlib, SQL, Databricks, Git, LLM and agentic workflows
 
 *Software:* Django, JavaScript, HTML/CSS, MongoDB
 
@@ -108,7 +108,7 @@ World Bank (2019). _Nepal Development Update, December 2019: Envisioning a Futur
 
 = Honors and Awards
 
-#award([Special Achievement Award, Data and Analytics Division, HCSC], "2024")
+#award([Special Achievement Award, Data and Analytics Division, Health Care Service Corporation], "2024")
 #award([Graduate Assistantship, NASA IMPACT, University of Alabama in Huntsville], "2021")
 #award([Hacker Noon Contributor of the Year, Algorithms (57% of the votes)], "2020")
 #award([Best Outgoing Student of the Year, Brindavan College of Engineering], "2017")
